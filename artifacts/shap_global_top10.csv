@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+Job Level,0.6751782
+Marital Status_Single,0.6556232
+Work-Life Balance,0.5053712
+Remote Work_No,0.4069934
+Distance from Home,0.27757213
+Company Reputation,0.2723386
+Gender_Female,0.21915038
+Number of Dependents,0.20187463
+Years at Company,0.1750335
+Number of Promotions,0.16883695

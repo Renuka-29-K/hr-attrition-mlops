@@ -1,0 +1,31 @@
+
+# Employee data - never commit
+data/
+*.csv
+!artifacts/shap_global_top10.csv
+*.zip
+
+# Python environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Locally trained model and employee-derived outputs
+artifacts/*.joblib
+artifacts/*predictions*.csv
+artifacts/shap_local_examples.json
+artifacts/fairness_report.json
+
+# Temporary files and logs
+*.log
+*.tmp

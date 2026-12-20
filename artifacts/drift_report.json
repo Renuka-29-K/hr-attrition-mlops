@@ -1,0 +1,283 @@
+{
+  "thresholds": {
+    "psi_stable": "<0.10",
+    "psi_warning": "0.10\u20130.25",
+    "psi_critical": ">=0.25",
+    "categorical_cramers_v_warning": 0.1,
+    "categorical_cramers_v_critical": 0.25
+  },
+  "baseline_train_vs_test": {
+    "Age": {
+      "type": "numeric",
+      "psi": 0.0022174129488198033,
+      "ks_statistic": 0.012064697004606495,
+      "status": "stable"
+    },
+    "Gender": {
+      "type": "categorical",
+      "chi_square_p_value": 0.15157185029039008,
+      "cramers_v": 0.005253845318593466,
+      "status": "stable"
+    },
+    "Years at Company": {
+      "type": "numeric",
+      "psi": 0.0011954410519130151,
+      "ks_statistic": 0.00925117752025828,
+      "status": "stable"
+    },
+    "Job Role": {
+      "type": "categorical",
+      "chi_square_p_value": 0.7135925526660645,
+      "cramers_v": 0.005335252492931596,
+      "status": "stable"
+    },
+    "Monthly Income": {
+      "type": "numeric",
+      "psi": 0.0007095945175112971,
+      "ks_statistic": 0.008081916176188142,
+      "status": "stable"
+    },
+    "Work-Life Balance": {
+      "type": "categorical",
+      "chi_square_p_value": 0.924143972892043,
+      "cramers_v": 0.002527581018464275,
+      "status": "stable"
+    },
+    "Job Satisfaction": {
+      "type": "categorical",
+      "chi_square_p_value": 0.09126682305660627,
+      "cramers_v": 0.009311780356923937,
+      "status": "stable"
+    },
+    "Performance Rating": {
+      "type": "categorical",
+      "chi_square_p_value": 0.30533646197219905,
+      "cramers_v": 0.006972280454961914,
+      "status": "stable"
+    },
+    "Number of Promotions": {
+      "type": "numeric",
+      "psi": 2.3367147367395707e-05,
+      "ks_statistic": 0.0017197888042276288,
+      "status": "stable"
+    },
+    "Overtime": {
+      "type": "categorical",
+      "chi_square_p_value": 0.6650602751483441,
+      "cramers_v": 0.0015861810642918029,
+      "status": "stable"
+    },
+    "Distance from Home": {
+      "type": "numeric",
+      "psi": 0.0007799729029520073,
+      "ks_statistic": 0.0077124271770752095,
+      "status": "stable"
+    },
+    "Education Level": {
+      "type": "categorical",
+      "chi_square_p_value": 0.6463910966409606,
+      "cramers_v": 0.005781559495665727,
+      "status": "stable"
+    },
+    "Marital Status": {
+      "type": "categorical",
+      "chi_square_p_value": 0.804286843581061,
+      "cramers_v": 0.00241808149548514,
+      "status": "stable"
+    },
+    "Number of Dependents": {
+      "type": "numeric",
+      "psi": 0.00027465123206130366,
+      "ks_statistic": 0.007300661636544303,
+      "status": "stable"
+    },
+    "Job Level": {
+      "type": "categorical",
+      "chi_square_p_value": 0.44409381703621764,
+      "cramers_v": 0.00466815926227833,
+      "status": "stable"
+    },
+    "Company Size": {
+      "type": "categorical",
+      "chi_square_p_value": 0.5917140858110147,
+      "cramers_v": 0.0037532833449204724,
+      "status": "stable"
+    },
+    "Company Tenure": {
+      "type": "numeric",
+      "psi": 0.0009567994722446187,
+      "ks_statistic": 0.005241626729062365,
+      "status": "stable"
+    },
+    "Remote Work": {
+      "type": "categorical",
+      "chi_square_p_value": 0.9967208477979186,
+      "cramers_v": 1.5057415311077622e-05,
+      "status": "stable"
+    },
+    "Leadership Opportunities": {
+      "type": "categorical",
+      "chi_square_p_value": 0.8692667043739042,
+      "cramers_v": 0.0006030191897508742,
+      "status": "stable"
+    },
+    "Innovation Opportunities": {
+      "type": "categorical",
+      "chi_square_p_value": 0.630639069952363,
+      "cramers_v": 0.0017616394782979424,
+      "status": "stable"
+    },
+    "Company Reputation": {
+      "type": "categorical",
+      "chi_square_p_value": 0.3019525498529004,
+      "cramers_v": 0.006998598637824162,
+      "status": "stable"
+    },
+    "Employee Recognition": {
+      "type": "categorical",
+      "chi_square_p_value": 0.22602338059959562,
+      "cramers_v": 0.007641790533279428,
+      "status": "stable"
+    }
+  },
+  "simulated_income_plus_20_percent": {
+    "Age": {
+      "type": "numeric",
+      "psi": 0.0022174129488198033,
+      "ks_statistic": 0.012064697004606495,
+      "status": "stable"
+    },
+    "Gender": {
+      "type": "categorical",
+      "chi_square_p_value": 0.15157185029039008,
+      "cramers_v": 0.005253845318593466,
+      "status": "stable"
+    },
+    "Years at Company": {
+      "type": "numeric",
+      "psi": 0.0011954410519130151,
+      "ks_statistic": 0.00925117752025828,
+      "status": "stable"
+    },
+    "Job Role": {
+      "type": "categorical",
+      "chi_square_p_value": 0.7135925526660645,
+      "cramers_v": 0.005335252492931596,
+      "status": "stable"
+    },
+    "Monthly Income": {
+      "type": "numeric",
+      "psi": 0.41579468353821836,
+      "ks_statistic": 0.2505470049780959,
+      "status": "critical"
+    },
+    "Work-Life Balance": {
+      "type": "categorical",
+      "chi_square_p_value": 0.924143972892043,
+      "cramers_v": 0.002527581018464275,
+      "status": "stable"
+    },
+    "Job Satisfaction": {
+      "type": "categorical",
+      "chi_square_p_value": 0.09126682305660627,
+      "cramers_v": 0.009311780356923937,
+      "status": "stable"
+    },
+    "Performance Rating": {
+      "type": "categorical",
+      "chi_square_p_value": 0.30533646197219905,
+      "cramers_v": 0.006972280454961914,
+      "status": "stable"
+    },
+    "Number of Promotions": {
+      "type": "numeric",
+      "psi": 2.3367147367395707e-05,
+      "ks_statistic": 0.0017197888042276288,
+      "status": "stable"
+    },
+    "Overtime": {
+      "type": "categorical",
+      "chi_square_p_value": 0.6650602751483441,
+      "cramers_v": 0.0015861810642918029,
+      "status": "stable"
+    },
+    "Distance from Home": {
+      "type": "numeric",
+      "psi": 0.0007799729029520073,
+      "ks_statistic": 0.0077124271770752095,
+      "status": "stable"
+    },
+    "Education Level": {
+      "type": "categorical",
+      "chi_square_p_value": 0.6463910966409606,
+      "cramers_v": 0.005781559495665727,
+      "status": "stable"
+    },
+    "Marital Status": {
+      "type": "categorical",
+      "chi_square_p_value": 0.804286843581061,
+      "cramers_v": 0.00241808149548514,
+      "status": "stable"
+    },
+    "Number of Dependents": {
+      "type": "numeric",
+      "psi": 0.00027465123206130366,
+      "ks_statistic": 0.007300661636544303,
+      "status": "stable"
+    },
+    "Job Level": {
+      "type": "categorical",
+      "chi_square_p_value": 0.44409381703621764,
+      "cramers_v": 0.00466815926227833,
+      "status": "stable"
+    },
+    "Company Size": {
+      "type": "categorical",
+      "chi_square_p_value": 0.5917140858110147,
+      "cramers_v": 0.0037532833449204724,
+      "status": "stable"
+    },
+    "Company Tenure": {
+      "type": "numeric",
+      "psi": 0.0009567994722446187,
+      "ks_statistic": 0.005241626729062365,
+      "status": "stable"
+    },
+    "Remote Work": {
+      "type": "categorical",
+      "chi_square_p_value": 0.9967208477979186,
+      "cramers_v": 1.5057415311077622e-05,
+      "status": "stable"
+    },
+    "Leadership Opportunities": {
+      "type": "categorical",
+      "chi_square_p_value": 0.8692667043739042,
+      "cramers_v": 0.0006030191897508742,
+      "status": "stable"
+    },
+    "Innovation Opportunities": {
+      "type": "categorical",
+      "chi_square_p_value": 0.630639069952363,
+      "cramers_v": 0.0017616394782979424,
+      "status": "stable"
+    },
+    "Company Reputation": {
+      "type": "categorical",
+      "chi_square_p_value": 0.3019525498529004,
+      "cramers_v": 0.006998598637824162,
+      "status": "stable"
+    },
+    "Employee Recognition": {
+      "type": "categorical",
+      "chi_square_p_value": 0.22602338059959562,
+      "cramers_v": 0.007641790533279428,
+      "status": "stable"
+    }
+  },
+  "limitations": [
+    "Drift indicates a change in feature distributions, not model performance degradation or causality.",
+    "The test split is an offline reference comparison, not a production monitoring stream.",
+    "Thresholds are pragmatic starting points and should be calibrated to sample size and business impact.",
+    "KS p-values are sample-size sensitive; interpret with effect sizes and operational context."
+  ]
+}

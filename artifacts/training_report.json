@@ -1,0 +1,121 @@
+{
+  "run_configuration": {
+    "folds": 5,
+    "trials": 15,
+    "full_assessment_run": true
+  },
+  "dataset": {
+    "train_rows": 59598,
+    "test_rows": 14900,
+    "positive_class": "Left",
+    "positive_rate_train": 0.475485754555522,
+    "positive_rate_test": 0.47194630872483223
+  },
+  "cv": {
+    "logistic_regression_engineered": {
+      "test_pr_auc": {
+        "mean": 0.8199173601899521,
+        "std": 0.0025429908092881176
+      },
+      "test_roc_auc": {
+        "mean": 0.8322408347249055,
+        "std": 0.003387464921840872
+      },
+      "test_f1": {
+        "mean": 0.7291260207156368,
+        "std": 0.006211143316269175
+      },
+      "test_precision": {
+        "mean": 0.7349555475415213,
+        "std": 0.0037373065269933553
+      },
+      "test_recall": {
+        "mean": 0.7234109334844641,
+        "std": 0.008862866629732935
+      }
+    },
+    "xgboost_raw_features": {
+      "test_pr_auc": {
+        "mean": 0.8369842129977283,
+        "std": 0.003891782811670727
+      },
+      "test_roc_auc": {
+        "mean": 0.8474763508936765,
+        "std": 0.004127299645026848
+      },
+      "test_f1": {
+        "mean": 0.7429055418062482,
+        "std": 0.004732386045712427
+      },
+      "test_precision": {
+        "mean": 0.7443535746799912,
+        "std": 0.005118190903458669
+      },
+      "test_recall": {
+        "mean": 0.7414782919697902,
+        "std": 0.00548064612364191
+      }
+    },
+    "xgboost_engineered_features": {
+      "test_pr_auc": {
+        "mean": 0.8369507896508536,
+        "std": 0.003844053117232358
+      },
+      "test_roc_auc": {
+        "mean": 0.8474101546881954,
+        "std": 0.004015928402576096
+      },
+      "test_f1": {
+        "mean": 0.742303863844815,
+        "std": 0.005030811557469071
+      },
+      "test_precision": {
+        "mean": 0.7448561618875671,
+        "std": 0.004352782848336537
+      },
+      "test_recall": {
+        "mean": 0.7397845292590827,
+        "std": 0.006569545003590398
+      }
+    }
+  },
+  "tuning": {
+    "trials": 15,
+    "folds": 5,
+    "best_cv_pr_auc": 0.8401457087235944,
+    "best_params": {
+      "model__subsample": 1.0,
+      "model__reg_lambda": 5,
+      "model__n_estimators": 300,
+      "model__min_child_weight": 3,
+      "model__max_depth": 4,
+      "model__learning_rate": 0.04,
+      "model__gamma": 0,
+      "model__colsample_bytree": 0.7
+    }
+  },
+  "threshold_selection": {
+    "threshold": 0.40475553274154663,
+    "rationale": "Highest out-of-fold recall among thresholds with precision >= 0.70.",
+    "oof_pr_auc": 0.8400924448671777
+  },
+  "test_metrics": {
+    "pr_auc": 0.8419446052905096,
+    "roc_auc": 0.8531480101423198,
+    "precision": 0.696973279735162,
+    "recall": 0.8383105802047781,
+    "f1": 0.7611362169141381,
+    "threshold": 0.40475553274154663,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        5305,
+        2563
+      ],
+      [
+        1137,
+        5895
+      ]
+    ]
+  },
+  "note": "Test metrics are a single final offline evaluation. Test labels were not used for tuning or threshold selection."
+}

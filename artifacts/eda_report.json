@@ -1,0 +1,484 @@
+{
+  "record_count": 59598,
+  "feature_count_excluding_id_and_target": 22,
+  "target_left_rate": 0.475485754555522,
+  "numeric_summary": [
+    {
+      "feature": "Age",
+      "count": 59598.0,
+      "mean": 38.56587469378167,
+      "std": 12.07967303066388,
+      "min": 18.0,
+      "25%": 28.0,
+      "50%": 39.0,
+      "75%": 49.0,
+      "max": 59.0
+    },
+    {
+      "feature": "Years at Company",
+      "count": 59598.0,
+      "mean": 15.753901137622067,
+      "std": 11.245981298832262,
+      "min": 1.0,
+      "25%": 7.0,
+      "50%": 13.0,
+      "75%": 23.0,
+      "max": 51.0
+    },
+    {
+      "feature": "Monthly Income",
+      "count": 59598.0,
+      "mean": 7302.397983153797,
+      "std": 2151.457423002539,
+      "min": 1316.0,
+      "25%": 5658.0,
+      "50%": 7354.0,
+      "75%": 8880.0,
+      "max": 16149.0
+    },
+    {
+      "feature": "Number of Promotions",
+      "count": 59598.0,
+      "mean": 0.8325782744387396,
+      "std": 0.9949911136183586,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 2.0,
+      "max": 4.0
+    },
+    {
+      "feature": "Distance from Home",
+      "count": 59598.0,
+      "mean": 50.00765126346522,
+      "std": 28.46645898943908,
+      "min": 1.0,
+      "25%": 25.0,
+      "50%": 50.0,
+      "75%": 75.0,
+      "max": 99.0
+    },
+    {
+      "feature": "Number of Dependents",
+      "count": 59598.0,
+      "mean": 1.6480754387731131,
+      "std": 1.5556888176132664,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 3.0,
+      "max": 6.0
+    },
+    {
+      "feature": "Company Tenure",
+      "count": 59598.0,
+      "mean": 55.758414711903086,
+      "std": 25.411089512757616,
+      "min": 2.0,
+      "25%": 36.0,
+      "50%": 56.0,
+      "75%": 76.0,
+      "max": 128.0
+    }
+  ],
+  "categorical_attrition_summary": [
+    {
+      "feature": "Gender",
+      "level": "Male",
+      "count": 32739,
+      "share": 0.5493305144467935,
+      "attrition_rate": 0.4294266776627264
+    },
+    {
+      "feature": "Gender",
+      "level": "Female",
+      "count": 26859,
+      "share": 0.45066948555320646,
+      "attrition_rate": 0.5316281320972486
+    },
+    {
+      "feature": "Job Role",
+      "level": "Technology",
+      "count": 15507,
+      "share": 0.260193295077016,
+      "attrition_rate": 0.4728832140323725
+    },
+    {
+      "feature": "Job Role",
+      "level": "Healthcare",
+      "count": 13642,
+      "share": 0.22890029866774053,
+      "attrition_rate": 0.4730977862483507
+    },
+    {
+      "feature": "Job Role",
+      "level": "Education",
+      "count": 12490,
+      "share": 0.2095707909661398,
+      "attrition_rate": 0.48718975180144114
+    },
+    {
+      "feature": "Job Role",
+      "level": "Media",
+      "count": 9574,
+      "share": 0.16064297459646296,
+      "attrition_rate": 0.4744098600376018
+    },
+    {
+      "feature": "Job Role",
+      "level": "Finance",
+      "count": 8385,
+      "share": 0.1406926406926407,
+      "attrition_rate": 0.4679785330948122
+    },
+    {
+      "feature": "Work-Life Balance",
+      "level": "Good",
+      "count": 22528,
+      "share": 0.37799926172019194,
+      "attrition_rate": 0.4055841619318182
+    },
+    {
+      "feature": "Work-Life Balance",
+      "level": "Fair",
+      "count": 18046,
+      "share": 0.3027953958186516,
+      "attrition_rate": 0.5746425800731464
+    },
+    {
+      "feature": "Work-Life Balance",
+      "level": "Excellent",
+      "count": 10719,
+      "share": 0.179855028692238,
+      "attrition_rate": 0.3581490810709954
+    },
+    {
+      "feature": "Work-Life Balance",
+      "level": "Poor",
+      "count": 8305,
+      "share": 0.13935031376891843,
+      "attrition_rate": 0.6010836845273931
+    },
+    {
+      "feature": "Job Satisfaction",
+      "level": "High",
+      "count": 29779,
+      "share": 0.49966441826906943,
+      "attrition_rate": 0.4529702139091306
+    },
+    {
+      "feature": "Job Satisfaction",
+      "level": "Very High",
+      "count": 12111,
+      "share": 0.20321151716500555,
+      "attrition_rate": 0.5288580629180084
+    },
+    {
+      "feature": "Job Satisfaction",
+      "level": "Medium",
+      "count": 11817,
+      "share": 0.19827846572032617,
+      "attrition_rate": 0.45324532453245325
+    },
+    {
+      "feature": "Job Satisfaction",
+      "level": "Low",
+      "count": 5891,
+      "share": 0.09884559884559885,
+      "attrition_rate": 0.5241894415209641
+    },
+    {
+      "feature": "Performance Rating",
+      "level": "Average",
+      "count": 35810,
+      "share": 0.6008590892311823,
+      "attrition_rate": 0.46151912873499024
+    },
+    {
+      "feature": "Performance Rating",
+      "level": "High",
+      "count": 11888,
+      "share": 0.1994697808651297,
+      "attrition_rate": 0.4607166890982503
+    },
+    {
+      "feature": "Performance Rating",
+      "level": "Below Average",
+      "count": 8950,
+      "share": 0.15017282459142925,
+      "attrition_rate": 0.5181005586592179
+    },
+    {
+      "feature": "Performance Rating",
+      "level": "Low",
+      "count": 2950,
+      "share": 0.0494983053122588,
+      "attrition_rate": 0.5752542372881356
+    },
+    {
+      "feature": "Overtime",
+      "level": "No",
+      "count": 40148,
+      "share": 0.6736467666700224,
+      "attrition_rate": 0.45613729201952774
+    },
+    {
+      "feature": "Overtime",
+      "level": "Yes",
+      "count": 19450,
+      "share": 0.3263532333299775,
+      "attrition_rate": 0.5154241645244216
+    },
+    {
+      "feature": "Education Level",
+      "level": "Bachelor\u2019s Degree",
+      "count": 17826,
+      "share": 0.29910399677841537,
+      "attrition_rate": 0.49315606417592284
+    },
+    {
+      "feature": "Education Level",
+      "level": "Associate Degree",
+      "count": 14915,
+      "share": 0.2502600758414712,
+      "attrition_rate": 0.48474689909487095
+    },
+    {
+      "feature": "Education Level",
+      "level": "Master\u2019s Degree",
+      "count": 12020,
+      "share": 0.20168462028927145,
+      "attrition_rate": 0.48926788685524125
+    },
+    {
+      "feature": "Education Level",
+      "level": "High School",
+      "count": 11748,
+      "share": 0.19712070874861573,
+      "attrition_rate": 0.4824651004426285
+    },
+    {
+      "feature": "Education Level",
+      "level": "PhD",
+      "count": 3089,
+      "share": 0.051830598342226246,
+      "attrition_rate": 0.24862415021042408
+    },
+    {
+      "feature": "Marital Status",
+      "level": "Married",
+      "count": 29908,
+      "share": 0.5018289204335716,
+      "attrition_rate": 0.361475190584459
+    },
+    {
+      "feature": "Marital Status",
+      "level": "Single",
+      "count": 20835,
+      "share": 0.34959226819691935,
+      "attrition_rate": 0.6682505399568035
+    },
+    {
+      "feature": "Marital Status",
+      "level": "Divorced",
+      "count": 8855,
+      "share": 0.14857881136950904,
+      "attrition_rate": 0.40700169395821567
+    },
+    {
+      "feature": "Job Level",
+      "level": "Entry",
+      "count": 23867,
+      "share": 0.4004664586059935,
+      "attrition_rate": 0.6319185486236226
+    },
+    {
+      "feature": "Job Level",
+      "level": "Mid",
+      "count": 23753,
+      "share": 0.39855364273968924,
+      "attrition_rate": 0.45564770765798007
+    },
+    {
+      "feature": "Job Level",
+      "level": "Senior",
+      "count": 11978,
+      "share": 0.20097989865431726,
+      "attrition_rate": 0.2031223910502588
+    },
+    {
+      "feature": "Company Size",
+      "level": "Medium",
+      "count": 29745,
+      "share": 0.49909392932648744,
+      "attrition_rate": 0.46579257017986214
+    },
+    {
+      "feature": "Company Size",
+      "level": "Small",
+      "count": 17935,
+      "share": 0.300932917211987,
+      "attrition_rate": 0.4987454697518818
+    },
+    {
+      "feature": "Company Size",
+      "level": "Large",
+      "count": 11918,
+      "share": 0.19997315346152555,
+      "attrition_rate": 0.4646752810874308
+    },
+    {
+      "feature": "Remote Work",
+      "level": "No",
+      "count": 48239,
+      "share": 0.8094063559179838,
+      "attrition_rate": 0.5289081448620411
+    },
+    {
+      "feature": "Remote Work",
+      "level": "Yes",
+      "count": 11359,
+      "share": 0.19059364408201618,
+      "attrition_rate": 0.24861343428118673
+    },
+    {
+      "feature": "Leadership Opportunities",
+      "level": "No",
+      "count": 56680,
+      "share": 0.9510386254572301,
+      "attrition_rate": 0.4766407904022583
+    },
+    {
+      "feature": "Leadership Opportunities",
+      "level": "Yes",
+      "count": 2918,
+      "share": 0.048961374542769893,
+      "attrition_rate": 0.453050034270048
+    },
+    {
+      "feature": "Innovation Opportunities",
+      "level": "No",
+      "count": 49895,
+      "share": 0.8371925232390348,
+      "attrition_rate": 0.480228479807596
+    },
+    {
+      "feature": "Innovation Opportunities",
+      "level": "Yes",
+      "count": 9703,
+      "share": 0.16280747676096513,
+      "attrition_rate": 0.4510975986808204
+    },
+    {
+      "feature": "Company Reputation",
+      "level": "Good",
+      "count": 29766,
+      "share": 0.4994462901439646,
+      "attrition_rate": 0.4291473493247329
+    },
+    {
+      "feature": "Company Reputation",
+      "level": "Poor",
+      "count": 12034,
+      "share": 0.20191952750092285,
+      "attrition_rate": 0.5649825494432441
+    },
+    {
+      "feature": "Company Reputation",
+      "level": "Fair",
+      "count": 11817,
+      "share": 0.19827846572032617,
+      "attrition_rate": 0.5194211728865195
+    },
+    {
+      "feature": "Company Reputation",
+      "level": "Excellent",
+      "count": 5981,
+      "share": 0.1003557166347864,
+      "attrition_rate": 0.43922420999832806
+    },
+    {
+      "feature": "Employee Recognition",
+      "level": "Low",
+      "count": 23758,
+      "share": 0.39863753817242187,
+      "attrition_rate": 0.4782810000841822
+    },
+    {
+      "feature": "Employee Recognition",
+      "level": "Medium",
+      "count": 18033,
+      "share": 0.30257726769354676,
+      "attrition_rate": 0.4771252703377142
+    },
+    {
+      "feature": "Employee Recognition",
+      "level": "High",
+      "count": 14844,
+      "share": 0.24906876069666767,
+      "attrition_rate": 0.4718404742656966
+    },
+    {
+      "feature": "Employee Recognition",
+      "level": "Very High",
+      "count": 2963,
+      "share": 0.04971643343736367,
+      "attrition_rate": 0.46135673304083696
+    }
+  ],
+  "numeric_by_target": [
+    {
+      "Attrition": "Left",
+      "Age_mean": 37.945,
+      "Age_median": 38.0,
+      "Years at Company_mean": 14.987,
+      "Years at Company_median": 12.0,
+      "Monthly Income_mean": 7276.69,
+      "Monthly Income_median": 7321.5,
+      "Number of Promotions_mean": 0.748,
+      "Number of Promotions_median": 0.0,
+      "Distance from Home_mean": 52.865,
+      "Distance from Home_median": 55.0,
+      "Number of Dependents_mean": 1.52,
+      "Number of Dependents_median": 1.0,
+      "Company Tenure_mean": 54.95,
+      "Company Tenure_median": 55.0
+    },
+    {
+      "Attrition": "Stayed",
+      "Age_mean": 39.128,
+      "Age_median": 39.0,
+      "Years at Company_mean": 16.449,
+      "Years at Company_median": 14.0,
+      "Monthly Income_mean": 7325.703,
+      "Monthly Income_median": 7380.0,
+      "Number of Promotions_mean": 0.909,
+      "Number of Promotions_median": 1.0,
+      "Distance from Home_mean": 47.417,
+      "Distance from Home_median": 45.0,
+      "Number of Dependents_mean": 1.764,
+      "Number of Dependents_median": 1.0,
+      "Company Tenure_mean": 56.491,
+      "Company Tenure_median": 56.0
+    }
+  ],
+  "tenure_relationship": {
+    "pearson_correlation": 0.44218001443585697,
+    "years_at_company_range": [
+      1,
+      51
+    ],
+    "company_tenure_range": [
+      2,
+      128
+    ],
+    "interpretation": "The columns have different ranges and should not be treated as interchangeable. Their exact business definitions are not supplied, so no derived ratio using them will be assumed without documenting the proxy."
+  },
+  "caveats": [
+    "Category-level attrition rates are descriptive and unadjusted for confounding.",
+    "The dataset appears synthetic/public and should not be treated as representative of a real employer without validation.",
+    "Age and Gender require fairness assessment and careful governance.",
+    "Employee ID is excluded from predictors.",
+    "Test labels are reserved for one final evaluation."
+  ]
+}

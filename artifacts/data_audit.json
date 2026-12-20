@@ -1,0 +1,218 @@
+{
+  "dataset": "Stealth Technologies Employee Attrition Classification Dataset",
+  "train_shape": [
+    59598,
+    24
+  ],
+  "test_shape": [
+    14900,
+    24
+  ],
+  "columns": [
+    "Employee ID",
+    "Age",
+    "Gender",
+    "Years at Company",
+    "Job Role",
+    "Monthly Income",
+    "Work-Life Balance",
+    "Job Satisfaction",
+    "Performance Rating",
+    "Number of Promotions",
+    "Overtime",
+    "Distance from Home",
+    "Education Level",
+    "Marital Status",
+    "Number of Dependents",
+    "Job Level",
+    "Company Size",
+    "Company Tenure",
+    "Remote Work",
+    "Leadership Opportunities",
+    "Innovation Opportunities",
+    "Company Reputation",
+    "Employee Recognition",
+    "Attrition"
+  ],
+  "dtypes": {
+    "Employee ID": "int64",
+    "Age": "int64",
+    "Gender": "object",
+    "Years at Company": "int64",
+    "Job Role": "object",
+    "Monthly Income": "int64",
+    "Work-Life Balance": "object",
+    "Job Satisfaction": "object",
+    "Performance Rating": "object",
+    "Number of Promotions": "int64",
+    "Overtime": "object",
+    "Distance from Home": "int64",
+    "Education Level": "object",
+    "Marital Status": "object",
+    "Number of Dependents": "int64",
+    "Job Level": "object",
+    "Company Size": "object",
+    "Company Tenure": "int64",
+    "Remote Work": "object",
+    "Leadership Opportunities": "object",
+    "Innovation Opportunities": "object",
+    "Company Reputation": "object",
+    "Employee Recognition": "object",
+    "Attrition": "object"
+  },
+  "missing_values": {
+    "train": {},
+    "test": {}
+  },
+  "duplicate_rows": {
+    "train": 0,
+    "test": 0
+  },
+  "employee_id_overlap": 0,
+  "target_distribution": {
+    "train": {
+      "Stayed": 31260,
+      "Left": 28338
+    },
+    "test": {
+      "Stayed": 7868,
+      "Left": 7032
+    }
+  },
+  "numeric_ranges": {
+    "Employee ID": {
+      "min": 1,
+      "median": 37209.5,
+      "max": 74498
+    },
+    "Age": {
+      "min": 18,
+      "median": 39.0,
+      "max": 59
+    },
+    "Years at Company": {
+      "min": 1,
+      "median": 13.0,
+      "max": 51
+    },
+    "Monthly Income": {
+      "min": 1316,
+      "median": 7354.0,
+      "max": 16149
+    },
+    "Number of Promotions": {
+      "min": 0,
+      "median": 1.0,
+      "max": 4
+    },
+    "Distance from Home": {
+      "min": 1,
+      "median": 50.0,
+      "max": 99
+    },
+    "Number of Dependents": {
+      "min": 0,
+      "median": 1.0,
+      "max": 6
+    },
+    "Company Tenure": {
+      "min": 2,
+      "median": 56.0,
+      "max": 128
+    }
+  },
+  "categorical_values": {
+    "Gender": [
+      "Male",
+      "Female"
+    ],
+    "Job Role": [
+      "Education",
+      "Media",
+      "Healthcare",
+      "Technology",
+      "Finance"
+    ],
+    "Work-Life Balance": [
+      "Excellent",
+      "Poor",
+      "Good",
+      "Fair"
+    ],
+    "Job Satisfaction": [
+      "Medium",
+      "High",
+      "Very High",
+      "Low"
+    ],
+    "Performance Rating": [
+      "Average",
+      "Low",
+      "High",
+      "Below Average"
+    ],
+    "Overtime": [
+      "No",
+      "Yes"
+    ],
+    "Education Level": [
+      "Associate Degree",
+      "Master\u2019s Degree",
+      "Bachelor\u2019s Degree",
+      "High School",
+      "PhD"
+    ],
+    "Marital Status": [
+      "Married",
+      "Divorced",
+      "Single"
+    ],
+    "Job Level": [
+      "Mid",
+      "Senior",
+      "Entry"
+    ],
+    "Company Size": [
+      "Medium",
+      "Small",
+      "Large"
+    ],
+    "Remote Work": [
+      "No",
+      "Yes"
+    ],
+    "Leadership Opportunities": [
+      "No",
+      "Yes"
+    ],
+    "Innovation Opportunities": [
+      "No",
+      "Yes"
+    ],
+    "Company Reputation": [
+      "Excellent",
+      "Fair",
+      "Poor",
+      "Good"
+    ],
+    "Employee Recognition": [
+      "Medium",
+      "Low",
+      "High",
+      "Very High"
+    ],
+    "Attrition": [
+      "Stayed",
+      "Left"
+    ]
+  },
+  "initial_observations": [
+    "Both supplied files contain Attrition labels; test labels are reserved for one final offline evaluation only.",
+    "Employee ID is a unique identifier and must not be used as a predictive feature.",
+    "No missing values or duplicate rows were found in either supplied file.",
+    "No Employee ID overlap was found between train and test.",
+    "Company Tenure has a range of 2 to 128 while Years at Company ranges from 1 to 51; their semantics require investigation before derived features are created.",
+    "The target is relatively balanced: approximately 47.55% Left in train and 47.19% Left in test.",
+    "Category-level attrition differences are descriptive associations, not causal effects."
+  ]
+}
