@@ -117,5 +117,23 @@
       ]
     ]
   },
+  "baseline_test_metrics": {
+    "pr_auc": 0.8193107926304539,
+    "roc_auc": 0.8334520621251793,
+    "precision": 0.7364150123170555,
+    "recall": 0.7226962457337884,
+    "f1": 0.7294911361515826,
+    "threshold": 0.5,
+    "confusion_matrix_tn_fp_fn_tp": [
+      [
+        6049,
+        1819
+      ],
+      [
+        1950,
+        5082
+      ]
+    ]
+  },
   "note": "Test metrics are a single final offline evaluation. Test labels were not used for tuning or threshold selection."
 }

@@ -43,8 +43,17 @@ def main():
     if candidates: _,threshold,_=max(candidates,key=lambda z:z[0]); rationale='Highest out-of-fold recall among thresholds with precision >= 0.70.'
     else:
         f1s=2*precision[:-1]*recall[:-1]/np.maximum(precision[:-1]+recall[:-1],1e-12); idx=int(np.argmax(f1s)); threshold=float(thresholds[idx]); rationale='No threshold reached 0.70 precision; selected maximum out-of-fold F1.'
-    best.fit(X,y); p_test=positive_probability(best,X_test)
-    report={'run_configuration':{'folds':args.folds,'trials':args.trials,'full_assessment_run':bool(args.folds>=5 and args.trials>=15)},'dataset':{'train_rows':len(train),'test_rows':len(test),'positive_class':'Left','positive_rate_train':float(y.mean()),'positive_rate_test':float(y_test.mean())},'cv':comparisons,'tuning':{'trials':args.trials,'folds':args.folds,'best_cv_pr_auc':float(search.best_score_),'best_params':search.best_params_},'threshold_selection':{'threshold':float(threshold),'rationale':rationale,'oof_pr_auc':float(average_precision_score(y,oof))},'test_metrics':metric_summary(y_test,p_test,threshold),'note':'Test metrics are a single final offline evaluation. Test labels were not used for tuning or threshold selection.'}
+    # Final test evaluation: baseline Logistic Regression vs tuned XGBoost.
+    # Both models are fitted only on training data.
+    lr.fit(X, y)
+    p_lr_test = positive_probability(lr, X_test)
+
+    best.fit(X, y)
+    p_test = positive_probability(best, X_test)
+
+    # Logistic Regression uses the standard 0.50 threshold.
+    baseline_test_metrics = metric_summary(y_test, p_lr_test, 0.50)
+    report={'run_configuration':{'folds':args.folds,'trials':args.trials,'full_assessment_run':bool(args.folds>=5 and args.trials>=15)},'dataset':{'train_rows':len(train),'test_rows':len(test),'positive_class':'Left','positive_rate_train':float(y.mean()),'positive_rate_test':float(y_test.mean())},'cv':comparisons,'tuning':{'trials':args.trials,'folds':args.folds,'best_cv_pr_auc':float(search.best_score_),'best_params':search.best_params_},'threshold_selection':{'threshold':float(threshold),'rationale':rationale,'oof_pr_auc':float(average_precision_score(y,oof))},'test_metrics':metric_summary(y_test,p_test,threshold),'baseline_test_metrics': baseline_test_metrics,'note':'Test metrics are a single final offline evaluation. Test labels were not used for tuning or threshold selection.'}
     (ROOT/'artifacts').mkdir(exist_ok=True); (ROOT/'artifacts/training_report.json').write_text(json.dumps(report,indent=2))
     import joblib; joblib.dump(best,ROOT/'artifacts/attrition_pipeline.joblib')
     pred=pd.DataFrame({'Employee ID':test[ID_COLUMN],'attrition_probability':p_test,'high_risk_flag':p_test>=threshold})

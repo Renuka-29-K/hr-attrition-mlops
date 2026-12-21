@@ -135,6 +135,19 @@ The test confusion matrix (TN, FP, FN, TP) was:
 | Actual Stayed | 5,305 | 2,563 |
 | Actual Left | 1,137 | 5,895 |
 
+### Baseline vs tuned model comparison
+
+The following table compares the Logistic Regression baseline with the tuned XGBoost model on the untouched test set.
+
+| Metric | Logistic Regression baseline | Tuned XGBoost |
+|---|---:|---:|
+| PR-AUC | 0.8193 | 0.8419 |
+| ROC-AUC | 0.8335 | 0.8531 |
+| Precision | 0.7364 | 0.6970 |
+| Recall | 0.7227 | 0.8383 |
+| F1-score | 0.7295 | 0.7611 |
+
+Tuned XGBoost achieved higher PR-AUC, ROC-AUC, recall and F1-score, while Logistic Regression achieved higher precision. XGBoost provides a stronger overall ranking and recall-oriented result, but its test precision of 0.6970 is slightly below the proposed 0.70 operating target.
 ## 9. Explainability
 
 `explain_and_monitor.py` writes:
@@ -198,19 +211,24 @@ For production use, batch runs should additionally record execution timestamps, 
 
 ## 12. Docker
 
-Build from the repository root:
+Build the Docker image from the repository root:
 
 ```powershell
-docker build -t hr-attrition-mlops:local .
+docker build -t hr-attrition-mlops:1.0 .
 ```
 
-Run the batch job (mount local input/output folders):
+Run batch inference using the local input and output folders:
 
 ```powershell
-docker run --rm -v "${PWD}/data:/app/data" -v "${PWD}/artifacts:/app/artifacts" hr-attrition-mlops:local --input /app/data/test.csv --output /app/artifacts/docker_predictions.csv
+docker run --rm `
+  -v "${PWD}/data:/app/data" `
+  -v "${PWD}/artifacts:/app/output" `
+  hr-attrition-mlops:1.0 `
+  --input /app/data/test.csv `
+  --output /app/output/docker_predictions.csv
 ```
 
-The Docker image contains code and the saved model artifact but not raw employee data. The `artifacts/` folder must contain the trained model and `training_report.json` before the image is built.
+The Docker image contains the application code and saved model artifact but does not include raw employee data. The local `artifacts/` folder must contain the trained model and `training_report.json` before the image is built.
 
 ### Container validation
 

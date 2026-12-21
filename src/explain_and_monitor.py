@@ -53,14 +53,55 @@ def main():
     importance=np.abs(sv).mean(axis=0)
     top=pd.DataFrame({'feature':names,'mean_abs_shap':importance}).sort_values('mean_abs_shap',ascending=False).head(10)
     top.to_csv(ROOT/'artifacts/shap_global_top10.csv',index=False)
-    sample_idx=np.argsort(model.predict_proba(X_test)[:,1])[-3:]
-    local=[]
+    sample_idx = np.argsort(model.predict_proba(X_test)[:, 1])[-3:]
+    local = []
     for idx in sample_idx:
-        row=X_test.iloc[[idx]]; transformed=prep.transform(feature_pipe.transform(row)); vals=explainer.shap_values(transformed)
-        if isinstance(vals,list): vals=vals[1]
-        impacts=pd.DataFrame({'feature':names,'shap_value':np.asarray(vals).reshape(-1)}).assign(abs_impact=lambda d:d.shap_value.abs()).sort_values('abs_impact',ascending=False).head(3)
-        local.append({'Employee ID':int(test.iloc[idx][ID_COLUMN]),'predicted_probability':float(model.predict_proba(row)[0,1]),'top_drivers':impacts[['feature','shap_value']].to_dict('records')})
-    (ROOT/'artifacts/shap_local_examples.json').write_text(json.dumps(local,indent=2))
+        row = X_test.iloc[[idx]]
+
+        transformed_row = prep.transform(feature_pipe.transform(row))
+        shap_values = explainer.shap_values(transformed_row)
+
+        if isinstance(shap_values, list):
+            shap_values = shap_values[1]
+
+        shap_values = np.asarray(shap_values).reshape(-1)
+
+        # Get the values actually supplied to the XGBoost model.
+        if hasattr(transformed_row, "toarray"):
+            transformed_values = transformed_row.toarray().reshape(-1)
+        else:
+            transformed_values = np.asarray(transformed_row).reshape(-1)
+
+        impacts = pd.DataFrame({
+            "feature": names,
+            "transformed_value": transformed_values,
+            "shap_value": shap_values
+        })
+
+        impacts["abs_impact"] = impacts["shap_value"].abs()
+        impacts["direction"] = np.where(
+            impacts["shap_value"] > 0,
+            "Pushes prediction towards Left",
+            "Pushes prediction towards Stayed"
+        )
+
+        impacts = impacts.sort_values(
+            "abs_impact", ascending=False
+        ).head(3)
+
+        local.append({
+            "Employee ID": int(test.iloc[idx][ID_COLUMN]),
+            "predicted_probability": float(
+                model.predict_proba(row)[0, 1]
+            ),
+            "top_drivers": impacts[
+                ["feature", "transformed_value", "shap_value", "direction"]
+            ].to_dict("records")
+        })
+
+    (ROOT / "artifacts/shap_local_examples.json").write_text(
+        json.dumps(local, indent=2)
+    )
     reference=X_train.copy(); current=X_test.copy()
     base=drift_report(reference,current)
     # Controlled pre-label drift simulation: shift income distribution upward by 20%.
